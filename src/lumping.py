@@ -31,12 +31,6 @@ def residence_times(P_hat):
     return 1.0 / (1.0 - np.diag(P_hat))
 
 
-def implied_timescales(P, k=10):
-    lam = np.sort(np.abs(np.linalg.eigvals(np.asarray(P, dtype=float))))[::-1]
-    lam = lam[1:k + 1]
-    return -1.0 / np.log(lam)
-
-
 def _start(pi, block):
     p0 = np.zeros(len(pi))
     p0[block] = pi[block] / pi[block].sum()

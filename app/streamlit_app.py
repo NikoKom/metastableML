@@ -418,9 +418,8 @@ with tab_s:
     st.plotly_chart(fig, width="stretch")
     st.caption("Svojstvene vrijednosti od H = D^(-1/2) W D^(-1/2), jednake onima od P za reverzibilan lanac. "
                "Broj vrijednosti blizu 1 prije velikog razmaka je broj metastabilnih stanja (Perronov klaster).")
-    ts = -1 / np.log(np.clip(np.abs(lam[1:m]), 1e-12, 1 - 1e-12))
-    st.dataframe(pd.DataFrame({"i": range(2, m + 1), "λᵢ": lam[1:m], "implicirana skala tᵢ [koraka]": ts})
-                 .style.format({"λᵢ": "{:.4f}", "implicirana skala tᵢ [koraka]": "{:.1f}"}),
+    st.dataframe(pd.DataFrame({"i": range(2, m + 1), "λᵢ": lam[1:m]})
+                 .style.format({"λᵢ": "{:.4f}"}),
                  hide_index=True, height=300)
 
 # ---------------------------------------------------------------- 4. agregirani lanac
