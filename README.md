@@ -8,7 +8,7 @@ Interaktivna aplikacija za pronalaženje metastabilnih skupova stanja Markovljev
 
 - **Učitavanje matrice**: podržava `.mat`, `.csv` i `.npy` datoteke, primjere Ph300 i Ph500 te generator sintetičkih matrica. Aplikacija može i CSV podatke (listu bridova, niz stanja, vremenske nizove ili tablicu značajki) sama pretvoriti u matricu prijelaza.
 - **Automatski prijedlog blokova**: koristi spektralno klasteriranje ili SVD bisekciju. Broj blokova bira se iz najvećeg razmaka u spektru.
-- **Mjere kvalitete**: na vrhu stranice uvijek su prikazani broj blokova, najmanja vjerojatnost ostanka u bloku, zbroj ostajanja tr P̂ P$ te podatak je li lanac gotovo raspregnut.
+- **Mjere kvalitete**: na vrhu stranice uvijek su prikazani broj blokova, najmanja vjerojatnost ostanka u bloku, zbroj ostajanja tr P̂ te podatak je li lanac gotovo raspregnut.
 - **Matrica**: prikazuje izvornu matricu i matricu preslaganu po blokovima, jednu uz drugu.
 - **Ručno uređivanje**: blokovi se mogu premještati, spajati i dijeliti, a pojedina stanja premještati iz bloka u blok. Prije svake izmjene prikazuje se pregled njezina učinka, a svaka se izmjena može poništiti.
 - **Spektar**: svojstvene vrijednosti matrice prijelaza.
