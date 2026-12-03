@@ -1,0 +1,21 @@
+# --- Core ---
+numpy
+scipy
+pandas
+
+# --- Machine learning ---
+scikit-learn
+
+# --- Visualisation ---
+matplotlib
+networkx
+jinja2
+
+# --- GUI ---
+streamlit>=1.50
+plotly
+
+# --- Notebook ---
+jupyter
+ipykernel
+
